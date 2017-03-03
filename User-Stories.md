@@ -19,5 +19,14 @@
        ## Confirmation: 
                - Battleship and Submarine ships produce no alert message when scanned.
 
+# **Scan Function Card:**
+           As a user, I want to be able to scan the certain position to see if there is any ship so that the game is easier.
+       ## Conversation:
+               - Scan to find the ships.
+               - Limited scan feature.
+               - Scan takes turn.
+       ## Confirmation:
+               - Scan works.
+
 
    
